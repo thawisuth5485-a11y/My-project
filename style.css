@@ -7,3 +7,11 @@ h2{
 body{
     background-color: blue;
 }
+img{
+    width: 30%;
+    height: 500px;
+}
+.con{
+    margin-left: 200px;
+    margin-top: 50px;
+}
